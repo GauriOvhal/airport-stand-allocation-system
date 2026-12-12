@@ -76,7 +76,7 @@ The application was developed and tested using Python 3.14.2.
 ### Step 1: Clone the repository
 
 ```bash
-git clone <your-repository-url>
+git clone "https://github.com/GauriOvhal/airport-stand-allocation-system.git"
 cd aleph-airport-allocation
 ```
 
