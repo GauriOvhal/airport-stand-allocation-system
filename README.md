@@ -77,7 +77,7 @@ The application was developed and tested using Python 3.14.2.
 
 ```bash
 git clone "https://github.com/GauriOvhal/airport-stand-allocation-system.git"
-cd aleph-airport-allocation
+cd airport-stand-allocation-system
 ```
 
 ### Step 2: Create a virtual environment
